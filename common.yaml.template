@@ -1,0 +1,10 @@
+substitutions:
+  name: pipe-heater-house-in
+  log_level: DEBUG
+  wifi_ssid: "ssid"
+  wifi_ap_ssid: "IoT"
+  mqtt_host: "192.168.0.1"
+  min_switch_interval: "30"
+  max_switch_duty_time: "10"
+  min_temperature: "10.0"
+  max_temperature: "28.0"
